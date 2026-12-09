@@ -1,3 +1,5 @@
+> **Fork note:** This repository is a fork of [upscayl/upscayl](https://github.com/upscayl/upscayl). The upstream documentation below is preserved; see the upstream repository for current releases and support.
+
 <div align="center">
 
   # v2.15 is out! 🥳 [Download Now ⬇️](https://github.com/upscayl/upscayl/releases/latest)
